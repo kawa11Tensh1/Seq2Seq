@@ -1,0 +1,23 @@
+# Dataset
+/sentences.csv
+/tatoeba_data/
+
+# Template
+/translation.ipynb
+/translation_seq2seq_full.ipynb
+
+# Python и Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Environment
+.venv/
+venv/
+
+# MacOS
+.DS_Store
+
+# Summary
+/Summary.md
+/Seq2Seq.docx
